@@ -169,18 +169,6 @@ Generates itineraries with real-time places, weather, transport and cost data.
 
 ---
 
-<!-- Contribution Snake Headline -->
-<div align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/rishhii-09/profile/output/github-snake-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/rishhii-09/profile/output/github-snake.svg" />
-    <img alt="github-snake" src="https://raw.githubusercontent.com/rishhii-09/profile/output/github-snake.svg" />
-  </picture>
-</div>
----
-
----
-
 <!-- Achievements Headline -->
 <img src="https://readme-typing-svg.demolab.com?font=Times+New+Roman&weight=700&size=24&duration=1&pause=100000&color=2DD4BF&vCenter=true&width=500&height=40&lines=%F0%9F%8F%86+Achievements+%26+Publications" alt="Achievements & Publications" />
 
@@ -245,3 +233,5 @@ I'm always up for talking about agentic AI, RAG, LLMOps, or building something t
 [![Gmail](https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:rishipatel092005@gmail.com)
 
 </div>
+<!-- Contribution Snake Headline -->
+![snake gif](https://github.com/rishhii-09/rishhii-09/blob/output/github-snake-dark.svg)
