@@ -1,9 +1,13 @@
 <div align="center">
 
-<!-- ANIMATED GREETING IN TIMES NEW ROMAN -->
-<a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=Times+New+Roman&weight=700&size=34&duration=1400&pause=600&color=2DD4BF&center=true&vCenter=true&width=600&height=65&lines=%F0%9F%91%8B+Hiii;Rishi+Patel;Here+%F0%9F%9A%80" alt="Hiii Rishi Here Animation" />
-</a>
+<div align="center">
+  <div align="center">
+  <a href="https://git.io/typing-svg">
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=34&duration=2000&pause=500&color=2DD4BF&center=true&vCenter=true&repeat=false&width=600&height=65&lines=Heyy%2C+Rishi+here" alt="Heyy Rishi Here" />
+  </a>
+</div>
+  </a>
+</div>
 
 <p><b>AI / ML Engineer · Agentic AI · LLMOps</b></p>
 
@@ -178,20 +182,6 @@ Generates itineraries with real-time places, weather, transport and cost data.
 
 ---
 
-<!-- GitHub Stats Headline -->
-<img src="https://readme-typing-svg.demolab.com?font=Times+New+Roman&weight=700&size=24&duration=1&pause=100000&color=2DD4BF&vCenter=true&width=400&height=40&lines=%F0%9F%93%8A+GitHub+Stats" alt="GitHub Stats" />
-
-<div align="center">
-
-<img height="180" src="https://github-readme-stats.vercel.app/api?username=rishhii-09&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true" alt="stats" />
-<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=rishhii-09&layout=compact&theme=tokyonight&hide_border=true" alt="top languages" />
-
-<img src="https://streak-stats.demolab.com/?user=rishhii-09&theme=tokyonight&hide_border=true" alt="streak" />
-
-<img src="https://github-profile-trophy.vercel.app/?username=rishhii-09&theme=tokyonight&no-frame=true&row=1&column=7" alt="trophies" />
-
-</div>
-
 ---
 
 <!-- Achievements Headline -->
@@ -222,8 +212,31 @@ Generates itineraries with real-time places, weather, transport and cost data.
   </tr>
 </table>
 
----
 
+
+<!-- Certifications Headline -->
+<img src="https://readme-typing-svg.demolab.com?font=Times+New+Roman&weight=700&size=24&duration=1&pause=100000&color=2DD4BF&vCenter=true&width=400&height=40&lines=%F0%9F%93%9C+Certifications" alt="Certifications" />
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <p><b>Cloud & AI</b></p>
+      <ul>
+        <li><b>Oracle:</b> OCI AI Foundations Associate</li>
+        <li><b>Microsoft:</b> AI & ML Concepts, AI in Azure, AI Agent, Power BI</li>
+        <li><b>AWS:</b> Cloud Essentials</li>
+      </ul>
+    </td>
+    <td width="50%" valign="top">
+      <p><b>Development & Systems</b></p>
+      <ul>
+        <li><b>Infosys Springboard:</b> AI/ML, Python, Java, Software Engineering & Agile</li>
+        <li><b>Cisco Networking Academy:</b> Linux Essentials</li>
+        <li><b>IIT Bombay Spoken Tutorial:</b> Java, CSS</li>
+      </ul>
+    </td>
+  </tr>
+</table>
 <!-- Let's Connect Headline -->
 <img src="https://readme-typing-svg.demolab.com?font=Times+New+Roman&weight=700&size=24&duration=1&pause=100000&color=2DD4BF&vCenter=true&width=400&height=40&lines=%F0%9F%A4%9D+Let's+Connect" alt="Let's Connect" />
 
