@@ -1,10 +1,14 @@
 <div align="center">
 
-<h1>Rishi Patel</h1>
+<!-- ANIMATED GREETING IN TIMES NEW ROMAN -->
+<a href="https://git.io/typing-svg">
+  <img src="https://readme-typing-svg.demolab.com?font=Times+New+Roman&weight=700&size=34&duration=1400&pause=600&color=2DD4BF&center=true&vCenter=true&width=600&height=65&lines=%F0%9F%91%8B+Hiii;Rishi+Patel;Here+%F0%9F%9A%80" alt="Hiii Rishi Here Animation" />
+</a>
+
 <p><b>AI / ML Engineer · Agentic AI · LLMOps</b></p>
 
 <a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1000&color=2DD4BF&center=true&vCenter=true&width=650&lines=Building+production-ready+AI+applications;Agentic+AI+%C2%B7+RAG+%C2%B7+LLMOps;Multi-agent+systems+with+LangGraph;B.Tech+ECS+%40+SAKEC+%C2%B7+Mumbai%2C+India" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Times+New+Roman&weight=600&size=20&pause=1000&color=E2E8F0&center=true&vCenter=true&width=650&lines=Building+production-ready+AI+applications;Agentic+AI+%C2%B7+RAG+%C2%B7+LLMOps;Multi-agent+systems+with+LangGraph;B.Tech+ECS+%40+SAKEC+%C2%B7+Mumbai%2C+India" alt="Typing SVG" />
 </a>
 
 <br/>
@@ -17,7 +21,8 @@
 
 ---
 
-## 👋 About Me
+<!-- About Me Headline -->
+<img src="https://readme-typing-svg.demolab.com?font=Times+New+Roman&weight=700&size=24&duration=1&pause=100000&color=2DD4BF&vCenter=true&width=400&height=40&lines=%F0%9F%91%8B+About+Me" alt="About Me" />
 
 I'm a **B.Tech student (Electronics & Computer Science, CGPA 8.34)** at Shah & Anchor Kutchhi Engineering College, Mumbai, focused on **Generative AI, Agentic AI and full-stack AI applications**.
 
@@ -31,54 +36,58 @@ I build systems that go beyond demos: multi-agent orchestration, hybrid RAG pipe
 
 ---
 
-## 🛠️ Tech Stack
+<!-- Tech Stack Headline -->
+<img src="https://readme-typing-svg.demolab.com?font=Times+New+Roman&weight=700&size=24&duration=1&pause=100000&color=2DD4BF&vCenter=true&width=400&height=40&lines=%F0%9F%9B%A0%EF%B8%8F+Tech+Stack" alt="Tech Stack" />
 
-<div align="center">
-
-**Languages**
-
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=postgresql&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
-
-**AI / ML**
-
-![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white)
-![LangGraph](https://img.shields.io/badge/LangGraph-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white)
-![Scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white)
-![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
-![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white)
-![Ollama](https://img.shields.io/badge/Ollama-000000?style=for-the-badge&logo=ollama&logoColor=white)
-![Qdrant](https://img.shields.io/badge/Qdrant-DC244C?style=for-the-badge&logo=qdrant&logoColor=white)
-
-**Backend & Frontend**
-
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
-![Django](https://img.shields.io/badge/Django-092E20?style=for-the-badge&logo=django&logoColor=white)
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
-![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white)
-
-**Databases & DevOps**
-
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
-![SQLite](https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white)
-![Neo4j](https://img.shields.io/badge/Neo4j-4581C3?style=for-the-badge&logo=neo4j&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![Prometheus](https://img.shields.io/badge/Prometheus-E6522C?style=for-the-badge&logo=prometheus&logoColor=white)
-![n8n](https://img.shields.io/badge/n8n-EA4B71?style=for-the-badge&logo=n8n&logoColor=white)
-![Vercel](https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white)
-
-</div>
+<table>
+  <tr>
+    <td width="62%" valign="top">
+      <p><b>Languages</b><br/>
+        <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
+        <img src="https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white" alt="C++" />
+        <img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=postgresql&logoColor=white" alt="SQL" />
+        <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript" />
+      </p>
+      <p><b>AI / ML</b><br/>
+        <img src="https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white" alt="LangChain" />
+        <img src="https://img.shields.io/badge/LangGraph-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white" alt="LangGraph" />
+        <img src="https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white" alt="Scikit-learn" />
+        <img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white" alt="NumPy" />
+        <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" alt="Pandas" />
+        <img src="https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white" alt="OpenCV" />
+        <img src="https://img.shields.io/badge/Ollama-000000?style=for-the-badge&logo=ollama&logoColor=white" alt="Ollama" />
+        <img src="https://img.shields.io/badge/Qdrant-DC244C?style=for-the-badge&logo=qdrant&logoColor=white" alt="Qdrant" />
+      </p>
+      <p><b>Backend & Frontend</b><br/>
+        <img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white" alt="FastAPI" />
+        <img src="https://img.shields.io/badge/Django-092E20?style=for-the-badge&logo=django&logoColor=white" alt="Django" />
+        <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React" />
+        <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" alt="Node.js" />
+        <img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white" alt="Streamlit" />
+      </p>
+      <p><b>Databases & DevOps</b><br/>
+        <img src="https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white" alt="MongoDB" />
+        <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" alt="MySQL" />
+        <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL" />
+        <img src="https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white" alt="SQLite" />
+        <img src="https://img.shields.io/badge/Neo4j-4581C3?style=for-the-badge&logo=neo4j&logoColor=white" alt="Neo4j" />
+        <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Docker" />
+        <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
+        <img src="https://img.shields.io/badge/Prometheus-E6522C?style=for-the-badge&logo=prometheus&logoColor=white" alt="Prometheus" />
+        <img src="https://img.shields.io/badge/n8n-EA4B71?style=for-the-badge&logo=n8n&logoColor=white" alt="n8n" />
+        <img src="https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Vercel" />
+      </p>
+    </td>
+    <td width="38%" align="center" valign="middle">
+      <img src="./coding.gif" width="100%" alt="Tech Stack Animation" />
+    </td>
+  </tr>
+</table>
 
 ---
 
-## 🚀 Featured Projects
+<!-- Featured Projects Headline -->
+<img src="https://readme-typing-svg.demolab.com?font=Times+New+Roman&weight=700&size=24&duration=1&pause=100000&color=2DD4BF&vCenter=true&width=400&height=40&lines=%F0%9F%9A%80+Featured+Projects" alt="Featured Projects" />
 
 <table>
 <tr>
@@ -144,7 +153,8 @@ Generates itineraries with real-time places, weather, transport and cost data.
 
 ---
 
-## 💼 Experience
+<!-- Experience Headline -->
+<img src="https://readme-typing-svg.demolab.com?font=Times+New+Roman&weight=700&size=24&duration=1&pause=100000&color=2DD4BF&vCenter=true&width=400&height=40&lines=%F0%9F%92%BC+Experience" alt="Experience" />
 
 **AIML Intern · FlyRank** *(Remote, July 2026)*
 
@@ -155,19 +165,21 @@ Generates itineraries with real-time places, weather, transport and cost data.
 
 ---
 
-## 🐍 Contribution Snake
+<!-- Contribution Snake Headline -->
+<img src="https://readme-typing-svg.demolab.com?font=Times+New+Roman&weight=700&size=24&duration=1&pause=100000&color=2DD4BF&vCenter=true&width=400&height=40&lines=%F0%9F%90%8D+Contribution+Snake" alt="Contribution Snake" />
 
 <div align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/rishhii-09/rishhii-09/output/github-snake-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/rishhii-09/rishhii-09/output/github-snake.svg" />
-    <img alt="github contribution grid snake animation" src="https://raw.githubusercontent.com/rishhii-09/rishhii-09/output/github-snake-dark.svg" width="100%" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/rishhii-09/profile/output/github-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/rishhii-09/profile/output/github-snake.svg" />
+    <img alt="github contribution grid snake animation" src="https://raw.githubusercontent.com/rishhii-09/profile/output/github-snake-dark.svg" width="100%" />
   </picture>
 </div>
 
 ---
 
-## 📊 GitHub Stats
+<!-- GitHub Stats Headline -->
+<img src="https://readme-typing-svg.demolab.com?font=Times+New+Roman&weight=700&size=24&duration=1&pause=100000&color=2DD4BF&vCenter=true&width=400&height=40&lines=%F0%9F%93%8A+GitHub+Stats" alt="GitHub Stats" />
 
 <div align="center">
 
@@ -182,27 +194,38 @@ Generates itineraries with real-time places, weather, transport and cost data.
 
 ---
 
-## 🏆 Certifications & Achievements
+<!-- Achievements Headline -->
+<img src="https://readme-typing-svg.demolab.com?font=Times+New+Roman&weight=700&size=24&duration=1&pause=100000&color=2DD4BF&vCenter=true&width=500&height=40&lines=%F0%9F%8F%86+Achievements+%26+Publications" alt="Achievements & Publications" />
 
-<details>
-<summary><b>Click to expand</b></summary>
-
-<br/>
-
-- **Oracle** OCI AI Foundations Associate
-- **Microsoft**: AI & ML Concepts, AI in Azure, AI Agent, Power BI
-- **AWS**: Cloud Essentials
-- **Infosys Springboard**: AI/ML, Python, Java, Software Engineering & Agile
-- **Cisco Networking Academy**: Linux Essentials
-- **IIT Bombay Spoken Tutorial**: Java, CSS
-- 🎖️ **National IDE Bootcamp (AICTE)**: selected by the Ministry of Education to build a tech product and pitch to venture capitalists (2026)
-- 📄 **Research paper**: *SpecsCart, AI Full-stack ecosystem structure integrated with modern AI frameworks*, DASDA, SAKEC 2025
-
-</details>
+<table>
+  <tr>
+    <td width="50%" valign="top" align="center">
+      <h3>🎖️ National IDE Bootcamp (AICTE)</h3>
+      <img src="https://img.shields.io/badge/AICTE_%C3%97_Ministry_of_Education-2026-0A66C2?style=for-the-badge&logo=trophy&logoColor=white" alt="AICTE Badge" />
+      <p align="left">
+        <br/>
+        Completed an intensive <b>AICTE & Ministry of Education</b> bootcamp focused on practical experience in <b>design-thinking methodologies</b>, <b>market-validation strategies</b>, and <b>product-framework execution</b>.
+        <br/><br/>
+        <i>Selected by the Ministry of Education to build a tech product and pitch to venture capitalists (2026).</i>
+      </p>
+    </td>
+    <td width="50%" valign="top" align="center">
+      <h3>📄 Research Paper · DASDA 2025</h3>
+      <img src="https://img.shields.io/badge/National_Conference-DASDA_2025-2DD4BF?style=for-the-badge&logo=googlescholar&logoColor=black" alt="Research Paper Badge" />
+      <p align="left">
+        <br/>
+        Presented at the <b>National Conference on Data-Centric AI for Sustainable Digital Age (DASDA 2025)</b>.
+        <br/><br/>
+        Developed a <b>scalable full-stack ecosystem structure</b> integrated with intelligent data frameworks.
+      </p>
+    </td>
+  </tr>
+</table>
 
 ---
 
-## 🤝 Let's Connect
+<!-- Let's Connect Headline -->
+<img src="https://readme-typing-svg.demolab.com?font=Times+New+Roman&weight=700&size=24&duration=1&pause=100000&color=2DD4BF&vCenter=true&width=400&height=40&lines=%F0%9F%A4%9D+Let's+Connect" alt="Let's Connect" />
 
 I'm always up for talking about agentic AI, RAG, LLMOps, or building something together.
 
