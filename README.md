@@ -170,16 +170,13 @@ Generates itineraries with real-time places, weather, transport and cost data.
 ---
 
 <!-- Contribution Snake Headline -->
-<img src="https://readme-typing-svg.demolab.com?font=Times+New+Roman&weight=700&size=24&duration=1&pause=100000&color=2DD4BF&vCenter=true&width=400&height=40&lines=Contribution+Snake" alt="Contribution Snake" />
-
 <div align="center">
-  <img
-  alt="GitHub contribution grid snake animation"
-  src="https://raw.githubusercontent.com/rishhii-09/profile/output/github-contribution-grid-snake-dark.svg"
-  width="100%"
-/>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/rishhii-09/profile/output/github-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/rishhii-09/profile/output/github-snake.svg" />
+    <img alt="github-snake" src="https://raw.githubusercontent.com/rishhii-09/profile/output/github-snake.svg" />
+  </picture>
 </div>
-
 ---
 
 ---
