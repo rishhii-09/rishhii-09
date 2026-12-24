@@ -9,6 +9,8 @@
 </a>
 
 <br/>
+<!-- GIF -->
+<img align="right" height="300" width="500" src="https://raw.githubusercontent.com/mikonoid/mikonoid/main/images/gifs/coder3.gif" />
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/YOUR_LINKEDIN)
 [![Gmail](https://img.shields.io/badge/Email-rishipatel092005@gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:rishipatel092005@gmail.com)
