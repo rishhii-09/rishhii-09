@@ -178,20 +178,6 @@ Generates itineraries with real-time places, weather, transport and cost data.
 
 ---
 
-<!-- GitHub Stats Headline -->
-<img src="https://readme-typing-svg.demolab.com?font=Times+New+Roman&weight=700&size=24&duration=1&pause=100000&color=2DD4BF&vCenter=true&width=400&height=40&lines=%F0%9F%93%8A+GitHub+Stats" alt="GitHub Stats" />
-
-<div align="center">
-
-<img height="180" src="https://github-readme-stats.vercel.app/api?username=rishhii-09&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true" alt="stats" />
-<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=rishhii-09&layout=compact&theme=tokyonight&hide_border=true" alt="top languages" />
-
-<img src="https://streak-stats.demolab.com/?user=rishhii-09&theme=tokyonight&hide_border=true" alt="streak" />
-
-<img src="https://github-profile-trophy.vercel.app/?username=rishhii-09&theme=tokyonight&no-frame=true&row=1&column=7" alt="trophies" />
-
-</div>
-
 ---
 
 <!-- Achievements Headline -->
