@@ -92,7 +92,7 @@ I build systems that go beyond demos: multi-agent orchestration, hybrid RAG pipe
 <!-- Experience Headline -->
 <img src="https://readme-typing-svg.demolab.com?font=Times+New+Roman&weight=700&size=24&duration=1&pause=100000&color=2DD4BF&vCenter=true&width=400&height=40&lines=%F0%9F%92%BC+Experience" alt="Experience" />
 
-**AIML Intern · FlyRank** *(Remote, July 2026)*
+**AIML Intern · FlyRank** *(Remote, July - Dec 2026)*
 
 - Built a content opportunity ranking system on **30,000 anonymized observations** using Python, Pandas, NumPy and Scikit-learn.
 - Compared a rule-based baseline against Logistic Regression, Decision Tree and Random Forest models.
