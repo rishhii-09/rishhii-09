@@ -175,7 +175,7 @@ Generates itineraries with real-time places, weather, transport and cost data.
 <div align="center">
   <img
     alt="GitHub contribution grid snake animation"
-    src="https://raw.githubusercontent.com/rishhii-09/profile/output/github-contribution-grid-snake.svg?raw=1"
+    src="https://raw.githubusercontent.com/rishhii-09/profile/output/github-contribution-grid-snake2.svg?raw=1"
     width="100%"
   />
 </div>
