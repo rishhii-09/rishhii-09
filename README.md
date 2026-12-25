@@ -232,4 +232,4 @@ I'm always up for talking about agentic AI, RAG, LLMOps, or building something t
 
 </div>
 <!-- Contribution Snake Headline -->
-![snake gif](https://github.com/rishhii-09/rishhii-09/blob/output/github-snake-dark.svg)
+![snake](https://raw.githubusercontent.com/rishhii-09/rishhii-09/output/snake-purple.svg)
