@@ -107,7 +107,7 @@ I build systems that go beyond demos: multi-agent orchestration, hybrid RAG pipe
 <tr>
 <td width="50%" valign="top">
 
-### 🧠 [Retrivex](https://github.com/rishhii-09/Retrivex)
+### -> [Retrivex](https://github.com/rishhii-09/Retrivex)
 **Agentic Hybrid RAG Assistant**
 
 A LangGraph state machine that routes each query to document retrieval, live web search (Tavily) or a direct LLM answer, so retrieval cost is only paid when needed.
@@ -121,7 +121,7 @@ A LangGraph state machine that routes each query to document retrieval, live web
 </td>
 <td width="50%" valign="top">
 
-### 🌐 [NexusAI](https://github.com/rishhii-09/NexusAI)
+### -> [NexusAI](https://github.com/rishhii-09/NexusAI)
 **Intelligent LLM Gateway & Observability Platform**
 
 An OpenAI-compatible gateway over OpenAI, Anthropic, Gemini and Groq via LiteLLM.
@@ -137,7 +137,7 @@ An OpenAI-compatible gateway over OpenAI, Anthropic, Gemini and Groq via LiteLLM
 <tr>
 <td width="50%" valign="top">
 
-### 🔍 [QueryMind](https://github.com/rishhii-09/QueryMind)
+### -> [QueryMind](https://github.com/rishhii-09/QueryMind)
 **Hybrid Text-to-SQL Agent with Evals**
 
 A LangGraph Text-to-SQL workflow with MCP tools and a bounded self-correction loop.
@@ -151,7 +151,7 @@ A LangGraph Text-to-SQL workflow with MCP tools and a bounded self-correction lo
 </td>
 <td width="50%" valign="top">
 
-### ✈️ [Agentic Travel Orchestrator](https://github.com/rishhii-09)
+### -> [Agentic Travel Orchestrator](https://github.com/rishhii-09)
 **Constraint-aware multi-day trip planner**
 
 Generates itineraries with real-time places, weather, transport and cost data.
