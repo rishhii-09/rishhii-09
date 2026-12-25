@@ -232,11 +232,13 @@ I'm always up for talking about agentic AI, RAG, LLMOps, or building something t
 
 </div>
 <!-- Contribution Snake Headline -->
+<!-- Contribution Snake Headline -->
+<img src="https://readme-typing-svg.demolab.com?font=Times+New+Roman&weight=700&size=24&duration=1&pause=100000&color=2DD4BF&vCenter=true&width=400&height=40&lines=Contribution+Snake" alt="Contribution Snake" />
+
 <div align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/rishhii-09/rishhii-09/output/snake-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/rishhii-09/rishhii-09/output/snake.svg" />
-    <img alt="github-snake" src="https://raw.githubusercontent.com/rishhii-09/rishhii-09/output/snake.svg" />
-  </picture>
+  <img
+    alt="GitHub contribution grid snake animation"
+    src="https://raw.githubusercontent.com/rishhii-09/rishhii-09/output/snake-blue.svg"
+    width="100%"
+  />
 </div>
-![snake](https://raw.githubusercontent.com/rishhii-09/rishhii-09/output/snake-blue.svg)
