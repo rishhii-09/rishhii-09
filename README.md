@@ -239,3 +239,4 @@ I'm always up for talking about agentic AI, RAG, LLMOps, or building something t
     <img alt="github-snake" src="https://raw.githubusercontent.com/rishhii-09/rishhii-09/output/snake.svg" />
   </picture>
 </div>
+![snake](https://raw.githubusercontent.com/rishhii-09/rishhii-09/output/snake-blue.svg)
