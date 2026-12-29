@@ -1,85 +1,148 @@
 <div align="center">
 
+  <!-- Animated Name: types "Hii ' Rishi Here" and stays permanent -->
 <div align="center">
-  <div align="center">
-  <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=34&duration=2000&pause=500&color=2DD4BF&center=true&vCenter=true&repeat=false&width=600&height=65&lines=Heyy%2C+Rishi+here" alt="Heyy Rishi Here" />
-  </a>
-</div>
-  </a>
+
+  <!-- Main line -->
+  <img
+    src="https://readme-typing-svg.demolab.com?font=Cinzel+Decorative&weight=700&size=40&duration=2000&pause=100000&repeat=false&color=FFFFFF&center=true&vCenter=true&width=520&height=70&lines=Hi%2C+Rishi+Patel"
+    alt="Hi, Rishi Patel"
+  />
+  <!-- "Here!" slightly dropped right after Patel -->
+  <img
+    src="https://readme-typing-svg.demolab.com?font=Cinzel+Decorative&weight=700&size=36&duration=2500&pause=100000&repeat=false&color=FFFFFF&center=false&vCenter=true&width=165&height=52&lines=Here!"
+    alt="Here!"
+  />
+
 </div>
 
-<p><b>AI / ML Engineer · Agentic AI · LLMOps</b></p>
+  <!-- Static Role Subtitle -->
+  <p><b>AI / ML Engineer · GenAI · Agentic AI · LLMOps</b></p>
 
-<a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=Times+New+Roman&weight=600&size=20&pause=1000&color=E2E8F0&center=true&vCenter=true&width=650&lines=Building+production-ready+AI+applications;Agentic+AI+%C2%B7+RAG+%C2%B7+LLMOps;Multi-agent+systems+with+LangGraph;B.Tech+ECS+%40+SAKEC+%C2%B7+Mumbai%2C+India" alt="Typing SVG" />
-</a>
+<!-- Looping Animated Roles -->
+  <img
+    src="https://readme-typing-svg.demolab.com?font=Times+New+Roman&weight=600&size=24&duration=2500&pause=1000&repeat=true&color=E2E8F0&center=true&vCenter=true&width=650&height=34&lines=Multi-Agent+Orchestrator;RAG+Architecture;Software+Developer;Full-Stack+Developer;App+Developer"
+    alt="Animated Roles"
+  />
+  <br/>
+
+  <!-- Social & Contact Badges -->
+  <a href="https://www.linkedin.com/in/rishi-patel09" target="_blank">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-1F2428?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  </a>
+  &nbsp;
+  <a href="mailto:rishipatel092005@gmail.com">
+    <img src="https://img.shields.io/badge/Email-rishipatel092005@gmail.com-1F2428?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" />
+  </a>
+
+</div>
+
+---
+
+<!-- About Me Headline (Bold Playfair Display) -->
+<div align="left">
+  <img
+    src="https://readme-typing-svg.demolab.com?font=Playfair+Display&weight=800&size=28&duration=1&pause=100000&repeat=false&color=FFFFFF&vCenter=true&width=400&height=46&lines=About+Me"
+    alt="About Me"
+  />
+</div>
+
+<!-- Greyish Shaded Bio Block -->
+> I engineer systems built for production rather than demos—focusing on **multi-agent orchestration**, **hybrid RAG pipelines**, **LLM gateways with observability**, and resilient backend architectures.
 
 <br/>
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/rishi-patel09)
-[![Gmail](https://img.shields.io/badge/Email-rishipatel092005@gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:rishipatel092005@gmail.com)
-[![GitHub](https://img.shields.io/badge/GitHub-rishhii--09-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/rishhii-09)
+<!-- Highlights Table (GitHub renders alternating rows in a dark-grey shade) -->
+<table>
+  <thead>
+    <tr>
+      <th align="left">Focus</th>
+      <th align="left">Highlights</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><b>Building</b></td>
+      <td>Agentic AI workflows &amp; LLMOps tooling</td>
+    </tr>
+    <tr>
+      <td><b>Experience</b></td>
+      <td>AIML Intern <b>@ FlyRank</b></td>
+    </tr>
+    <tr>
+      <td><b>Publication</b></td>
+      <td><i>SpecsCart</i> — National Conference on Data Science &amp; AI (DASDA), SAKEC 2025</td>
+    </tr>
+    <tr>
+      <td><b>Recognition</b></td>
+      <td>Selected for the <b>National IDE Bootcamp (AICTE)</b>, Ministry of Education (2026)</td>
+    </tr>
+    <tr>
+      <td><b>Open To</b></td>
+      <td>AI/ML Internships · GenAI &amp; Backend Engineering Roles · Collaborations</td>
+    </tr>
+  </tbody>
+</table>
 
+<br/>
+
+---
+
+<!-- Tech Stack Headline (Bold Playfair Display) -->
+<!-- Tech Stack Headline (Bold Playfair Display) -->
+<div align="left">
+  <img
+    src="https://readme-typing-svg.demolab.com?font=Playfair+Display&weight=800&size=28&duration=1&pause=100000&repeat=false&color=FFFFFF&vCenter=true&width=400&height=46&lines=Tech+Stack"
+    alt="Tech Stack"
+  />
 </div>
-
----
-
-<!-- About Me Headline -->
-<img src="https://readme-typing-svg.demolab.com?font=Times+New+Roman&weight=700&size=24&duration=1&pause=100000&color=2DD4BF&vCenter=true&width=400&height=40&lines=%F0%9F%91%8B+About+Me" alt="About Me" />
-
-I'm a **B.Tech student (Electronics & Computer Science, CGPA 8.34)** at Shah & Anchor Kutchhi Engineering College, Mumbai, focused on **Generative AI, Agentic AI and full-stack AI applications**.
-
-I build systems that go beyond demos: multi-agent orchestration, hybrid RAG pipelines, LLM gateways with observability, and backends that hold up in production.
-
-- 🔭 Currently building: **agentic systems & LLMOps tooling**
-- 💼 Recent: **AIML Intern @ FlyRank**
-- 📄 Published: **SpecsCart**, National Conference on Data Science & AI (DASDA), SAKEC 2025
-- 🚀 Selected for the **National IDE Bootcamp (AICTE)**, Ministry of Education (2026)
-- 📫 Open to: **AI/ML internships, GenAI and backend roles, collaborations**
-
----
-
-<!-- Tech Stack Headline -->
-<img src="https://readme-typing-svg.demolab.com?font=Times+New+Roman&weight=700&size=24&duration=1&pause=100000&color=2DD4BF&vCenter=true&width=400&height=40&lines=%F0%9F%9B%A0%EF%B8%8F+Tech+Stack" alt="Tech Stack" />
 
 <table>
   <tr>
     <td width="62%" valign="top">
       <p><b>Languages</b><br/>
-        <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
-        <img src="https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white" alt="C++" />
-        <img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=postgresql&logoColor=white" alt="SQL" />
-        <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript" />
+        <img src="https://img.shields.io/badge/Python-1F2428?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
+        <img src="https://img.shields.io/badge/C++-1F2428?style=for-the-badge&logo=cplusplus&logoColor=white" alt="C++" />
+        <img src="https://img.shields.io/badge/SQL-1F2428?style=for-the-badge&logo=postgresql&logoColor=white" alt="SQL" />
       </p>
       <p><b>AI / ML</b><br/>
-        <img src="https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white" alt="LangChain" />
-        <img src="https://img.shields.io/badge/LangGraph-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white" alt="LangGraph" />
-        <img src="https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white" alt="Scikit-learn" />
-        <img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white" alt="NumPy" />
-        <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" alt="Pandas" />
-        <img src="https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white" alt="OpenCV" />
-        <img src="https://img.shields.io/badge/Ollama-000000?style=for-the-badge&logo=ollama&logoColor=white" alt="Ollama" />
-        <img src="https://img.shields.io/badge/Qdrant-DC244C?style=for-the-badge&logo=qdrant&logoColor=white" alt="Qdrant" />
+        <img src="https://img.shields.io/badge/LangChain-1F2428?style=for-the-badge&logo=langchain&logoColor=white" alt="LangChain" />
+        <img src="https://img.shields.io/badge/LangGraph-1F2428?style=for-the-badge&logo=langchain&logoColor=white" alt="LangGraph" />
+        <img src="https://img.shields.io/badge/VectorDB-1F2428?style=for-the-badge&logo=qdrant&logoColor=white" alt="VectorDB" />
+        <img src="https://img.shields.io/badge/LLM-1F2428?style=for-the-badge&logo=openai&logoColor=white" alt="LLM" />
+        <img src="https://img.shields.io/badge/Scikit--learn-1F2428?style=for-the-badge&logo=scikitlearn&logoColor=white" alt="Scikit-learn" />
+        <img src="https://img.shields.io/badge/NumPy-1F2428?style=for-the-badge&logo=numpy&logoColor=white" alt="NumPy" />
+        <img src="https://img.shields.io/badge/Pandas-1F2428?style=for-the-badge&logo=pandas&logoColor=white" alt="Pandas" />
+        <img src="https://img.shields.io/badge/OpenCV-1F2428?style=for-the-badge&logo=opencv&logoColor=white" alt="OpenCV" />
+        <img src="https://img.shields.io/badge/NLP-1F2428?style=for-the-badge&logo=huggingface&logoColor=white" alt="NLP" />
+        <img src="https://img.shields.io/badge/Prompting-1F2428?style=for-the-badge&logo=probot&logoColor=white" alt="Prompting" />
+        <img src="https://img.shields.io/badge/RAG-1F2428?style=for-the-badge&logo=llamaindex&logoColor=white" alt="RAG" />
+        <img src="https://img.shields.io/badge/Agentic_AI-1F2428?style=for-the-badge&logo=robotframework&logoColor=white" alt="Agentic AI" />
       </p>
-      <p><b>Backend & Frontend</b><br/>
-        <img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white" alt="FastAPI" />
-        <img src="https://img.shields.io/badge/Django-092E20?style=for-the-badge&logo=django&logoColor=white" alt="Django" />
-        <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React" />
-        <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" alt="Node.js" />
-        <img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white" alt="Streamlit" />
+      <p><b>Backend</b><br/>
+        <img src="https://img.shields.io/badge/FastAPI-1F2428?style=for-the-badge&logo=fastapi&logoColor=white" alt="FastAPI" />
+        <img src="https://img.shields.io/badge/Django-1F2428?style=for-the-badge&logo=django&logoColor=white" alt="Django" />
+        <img src="https://img.shields.io/badge/REST_APIs-1F2428?style=for-the-badge&logo=swagger&logoColor=white" alt="REST APIs" />
       </p>
-      <p><b>Databases & DevOps</b><br/>
-        <img src="https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white" alt="MongoDB" />
-        <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" alt="MySQL" />
-        <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL" />
-        <img src="https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white" alt="SQLite" />
-        <img src="https://img.shields.io/badge/Neo4j-4581C3?style=for-the-badge&logo=neo4j&logoColor=white" alt="Neo4j" />
-        <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Docker" />
-        <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
-        <img src="https://img.shields.io/badge/Prometheus-E6522C?style=for-the-badge&logo=prometheus&logoColor=white" alt="Prometheus" />
-        <img src="https://img.shields.io/badge/n8n-EA4B71?style=for-the-badge&logo=n8n&logoColor=white" alt="n8n" />
-        <img src="https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Vercel" />
+      <p><b>Frontend</b><br/>
+        <img src="https://img.shields.io/badge/React.js-1F2428?style=for-the-badge&logo=react&logoColor=white" alt="React.js" />
+        <img src="https://img.shields.io/badge/HTML-1F2428?style=for-the-badge&logo=html5&logoColor=white" alt="HTML" />
+        <img src="https://img.shields.io/badge/CSS-1F2428?style=for-the-badge&logo=css3&logoColor=white" alt="CSS" />
+        <img src="https://img.shields.io/badge/Streamlit-1F2428?style=for-the-badge&logo=streamlit&logoColor=white" alt="Streamlit" />
+        <img src="https://img.shields.io/badge/TypeScript-1F2428?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript" />
+      </p>
+      <p><b>Databases</b><br/>
+        <img src="https://img.shields.io/badge/MongoDB-1F2428?style=for-the-badge&logo=mongodb&logoColor=white" alt="MongoDB" />
+        <img src="https://img.shields.io/badge/MySQL-1F2428?style=for-the-badge&logo=mysql&logoColor=white" alt="MySQL" />
+        <img src="https://img.shields.io/badge/SQLite-1F2428?style=for-the-badge&logo=sqlite&logoColor=white" alt="SQLite" />
+        <img src="https://img.shields.io/badge/Vector_DB-1F2428?style=for-the-badge&logo=qdrant&logoColor=white" alt="Vector DB" />
+      </p>
+      <p><b>Cloud &amp; DevOps Tools</b><br/>
+        <img src="https://img.shields.io/badge/Git-1F2428?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
+        <img src="https://img.shields.io/badge/Ollama-1F2428?style=for-the-badge&logo=ollama&logoColor=white" alt="Ollama" />
+        <img src="https://img.shields.io/badge/Render-1F2428?style=for-the-badge&logo=render&logoColor=white" alt="Render" />
+        <img src="https://img.shields.io/badge/Vercel-1F2428?style=for-the-badge&logo=vercel&logoColor=white" alt="Vercel" />
+        <img src="https://img.shields.io/badge/n8n-1F2428?style=for-the-badge&logo=n8n&logoColor=white" alt="n8n" />
       </p>
     </td>
     <td width="38%" align="center" valign="middle">
@@ -89,82 +152,122 @@ I build systems that go beyond demos: multi-agent orchestration, hybrid RAG pipe
 </table>
 
 ---
-<!-- Experience Headline -->
-<img src="https://readme-typing-svg.demolab.com?font=Times+New+Roman&weight=700&size=24&duration=1&pause=100000&color=2DD4BF&vCenter=true&width=400&height=40&lines=%F0%9F%92%BC+Experience" alt="Experience" />
 
-**AIML Intern · FlyRank** *(Remote, July - Dec 2026)*
-
-- Built a content opportunity ranking system on **30,000 anonymized observations** using Python, Pandas, NumPy and Scikit-learn.
-- Compared a rule-based baseline against Logistic Regression, Decision Tree and Random Forest models.
-- Improved **Precision@50 from 0.46 → 0.58 (~26%)** with client-level holdout validation and zero client overlap.
-- Ran data-leakage and validation audits, and turned model outputs into a human-reviewed action playbook.
-
----
-<!-- Featured Projects Headline -->
-<img src="https://readme-typing-svg.demolab.com?font=Times+New+Roman&weight=700&size=24&duration=1&pause=100000&color=2DD4BF&vCenter=true&width=400&height=40&lines=%F0%9F%9A%80+Featured+Projects" alt="Featured Projects" />
+<!-- Experience Headline (Bold Playfair Display) -->
+<!-- Experience Headline (Bold Playfair Display) -->
+<div align="left">
+  <img
+    src="https://readme-typing-svg.demolab.com?font=Playfair+Display&weight=800&size=28&duration=1&pause=100000&repeat=false&color=FFFFFF&vCenter=true&width=400&height=46&lines=Experience"
+    alt="Experience"
+  />
+</div>
 
 <table>
-<tr>
-<td width="50%" valign="top">
-
-### -> [Retrivex](https://github.com/rishhii-09/Retrivex)
-**Agentic Hybrid RAG Assistant**
-
-A LangGraph state machine that routes each query to document retrieval, live web search (Tavily) or a direct LLM answer, so retrieval cost is only paid when needed.
-
-- Hybrid retrieval: Qdrant dense search + keyword search
-- Corrective loop: LLM relevance grading, query rewriting, bounded retries, web fallback
-- GraphRAG with Neo4j for multi-hop reasoning
-
-`Python` `LangGraph` `FastAPI` `Qdrant` `MongoDB` `Neo4j` `Groq`
-
-</td>
-<td width="50%" valign="top">
-
-### -> [NexusAI](https://github.com/rishhii-09/NexusAI)
-**Intelligent LLM Gateway & Observability Platform**
-
-An OpenAI-compatible gateway over OpenAI, Anthropic, Gemini and Groq via LiteLLM.
-
-- Model routing, retries, fallbacks, streaming, tool calling, vision
-- API-key management, per-key rate limits, monthly USD budgets
-- Prometheus metrics (latency, TTFT, tokens, cost), JSON logging, secret redaction
-
-`Python` `FastAPI` `LiteLLM` `PostgreSQL` `Prometheus`
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-### -> [QueryMind](https://github.com/rishhii-09/QueryMind)
-**Hybrid Text-to-SQL Agent with Evals**
-
-A LangGraph Text-to-SQL workflow with MCP tools and a bounded self-correction loop.
-
-- Hybrid RAG schema retrieval (BM25 + vector search, RRF, FK expansion)
-- Layered SQLGlot AST guardrails & read-only role (15/15 write/DDL blocked)
-- 50-question gold-SQL eval harness (73.3% baseline accuracy) + Langfuse tracing
-
-`Python` `LangGraph` `FastMCP` `FastAPI` `Next.js` `PostgreSQL` `SQLGlot`
-
-</td>
-<td width="50%" valign="top">
-
-### -> [Agentic Travel Orchestrator](https://github.com/rishhii-09)
-**Constraint-aware multi-day trip planner**
-
-Generates itineraries with real-time places, weather, transport and cost data.
-
-- Deterministic budget validation, kept separate from LLM reasoning
-- Cached graph instances, bounded re-planning, timeouts and fallbacks
-
-`LangGraph` `FastAPI` `React` `Node.js` `MongoDB` `Google Places`
-
-</td>
-</tr>
+  <thead>
+    <tr>
+      <th align="left">AIML Intern · FlyRank &nbsp;|&nbsp; <i>Remote · July – Dec 2026</i></th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td align="left">
+        <ul>
+          <li>Built a content opportunity ranking system on <b>30,000 anonymized observations</b> using Python, Pandas, NumPy, and Scikit-learn.</li>
+          <li>Compared a rule-based baseline against Logistic Regression, Decision Tree, and Random Forest models.</li>
+          <li>Improved <b>Precision@50 from 0.46 → 0.58 (~26%)</b> with client-level holdout validation and zero client overlap.</li>
+          <li>Ran data-leakage and validation audits, and turned model outputs into a human-reviewed action playbook.</li>
+        </ul>
+      </td>
+    </tr>
+  </tbody>
 </table>
+---
+<!-- Featured Projects Headline (Bold Playfair Display) -->
+<div align="left">
+  <img
+    src="https://readme-typing-svg.demolab.com?font=Playfair+Display&weight=800&size=28&duration=1&pause=100000&repeat=false&color=FFFFFF&vCenter=true&width=420&height=46&lines=Featured+Projects"
+    alt="Featured Projects"
+  />
+</div>
 
+<table>
+  <thead>
+    <tr>
+      <th width="50%" align="left"><a href="https://github.com/rishhii-09/Retrivex">Retrivex</a> &nbsp;·&nbsp; <i>Agentic Hybrid RAG</i></th>
+      <th width="50%" align="left"><a href="https://github.com/rishhii-09/NexusAI">NexusAI</a> &nbsp;·&nbsp; <i>LLM Gateway &amp; Observability</i></th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td width="50%" valign="top">
+        A LangGraph state machine that routes each query to document retrieval, live web search (Tavily), or a direct LLM answer so retrieval cost is only paid when needed.
+        <ul>
+          <li>Hybrid retrieval: Qdrant dense search + keyword search</li>
+          <li>Corrective loop: LLM relevance grading, query rewriting, bounded retries, web fallback</li>
+          <li>GraphRAG with Neo4j for multi-hop reasoning</li>
+        </ul>
+        <img src="https://img.shields.io/badge/Python-1F2428?style=flat-square&logo=python&logoColor=white" alt="Python" />
+        <img src="https://img.shields.io/badge/LangGraph-1F2428?style=flat-square&logo=langchain&logoColor=white" alt="LangGraph" />
+        <img src="https://img.shields.io/badge/FastAPI-1F2428?style=flat-square&logo=fastapi&logoColor=white" alt="FastAPI" />
+        <img src="https://img.shields.io/badge/Qdrant-1F2428?style=flat-square&logo=qdrant&logoColor=white" alt="Qdrant" />
+        <img src="https://img.shields.io/badge/MongoDB-1F2428?style=flat-square&logo=mongodb&logoColor=white" alt="MongoDB" />
+        <img src="https://img.shields.io/badge/Neo4j-1F2428?style=flat-square&logo=neo4j&logoColor=white" alt="Neo4j" />
+        <img src="https://img.shields.io/badge/Groq-1F2428?style=flat-square&logoColor=white" alt="Groq" />
+      </td>
+      <td width="50%" valign="top">
+        An OpenAI-compatible gateway over OpenAI, Anthropic, Gemini, and Groq via LiteLLM.
+        <ul>
+          <li>Model routing, retries, fallbacks, streaming, tool calling, and vision</li>
+          <li>API-key management, per-key rate limits, and monthly USD budgets</li>
+          <li>Prometheus metrics (latency, TTFT, tokens, cost), JSON logging, secret redaction</li>
+        </ul>
+        <img src="https://img.shields.io/badge/Python-1F2428?style=flat-square&logo=python&logoColor=white" alt="Python" />
+        <img src="https://img.shields.io/badge/FastAPI-1F2428?style=flat-square&logo=fastapi&logoColor=white" alt="FastAPI" />
+        <img src="https://img.shields.io/badge/LiteLLM-1F2428?style=flat-square&logoColor=white" alt="LiteLLM" />
+        <img src="https://img.shields.io/badge/PostgreSQL-1F2428?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL" />
+        <img src="https://img.shields.io/badge/Prometheus-1F2428?style=flat-square&logo=prometheus&logoColor=white" alt="Prometheus" />
+      </td>
+    </tr>
+  </tbody>
+  <thead>
+    <tr>
+      <th width="50%" align="left"><a href="https://github.com/rishhii-09/QueryMind">QueryMind</a> &nbsp;·&nbsp; <i>Text-to-SQL Agent &amp; Evals</i></th>
+      <th width="50%" align="left"><a href="https://github.com/rishhii-09">Agentic Travel Orchestrator</a> &nbsp;·&nbsp; <i>Trip Planner</i></th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td width="50%" valign="top">
+        A LangGraph Text-to-SQL workflow with MCP tools and a bounded self-correction loop.
+        <ul>
+          <li>Hybrid RAG schema retrieval (BM25 + vector search, RRF, FK expansion)</li>
+          <li>Layered SQLGlot AST guardrails &amp; read-only role (15/15 write/DDL blocked)</li>
+          <li>50-question gold-SQL eval harness (73.3% baseline accuracy) + Langfuse tracing</li>
+        </ul>
+        <img src="https://img.shields.io/badge/Python-1F2428?style=flat-square&logo=python&logoColor=white" alt="Python" />
+        <img src="https://img.shields.io/badge/LangGraph-1F2428?style=flat-square&logo=langchain&logoColor=white" alt="LangGraph" />
+        <img src="https://img.shields.io/badge/FastMCP-1F2428?style=flat-square&logoColor=white" alt="FastMCP" />
+        <img src="https://img.shields.io/badge/FastAPI-1F2428?style=flat-square&logo=fastapi&logoColor=white" alt="FastAPI" />
+        <img src="https://img.shields.io/badge/Next.js-1F2428?style=flat-square&logo=nextdotjs&logoColor=white" alt="Next.js" />
+        <img src="https://img.shields.io/badge/PostgreSQL-1F2428?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL" />
+        <img src="https://img.shields.io/badge/SQLGlot-1F2428?style=flat-square&logoColor=white" alt="SQLGlot" />
+      </td>
+      <td width="50%" valign="top">
+        A constraint-aware multi-day trip planner generating itineraries with real-time places, weather, transport, and cost data.
+        <ul>
+          <li>Deterministic budget validation, kept separate from LLM reasoning</li>
+          <li>Cached graph instances, bounded re-planning, timeouts, and fallbacks</li>
+        </ul>
+        <img src="https://img.shields.io/badge/LangGraph-1F2428?style=flat-square&logo=langchain&logoColor=white" alt="LangGraph" />
+        <img src="https://img.shields.io/badge/FastAPI-1F2428?style=flat-square&logo=fastapi&logoColor=white" alt="FastAPI" />
+        <img src="https://img.shields.io/badge/React-1F2428?style=flat-square&logo=react&logoColor=white" alt="React" />
+        <img src="https://img.shields.io/badge/Node.js-1F2428?style=flat-square&logo=nodedotjs&logoColor=white" alt="Node.js" />
+        <img src="https://img.shields.io/badge/MongoDB-1F2428?style=flat-square&logo=mongodb&logoColor=white" alt="MongoDB" />
+        <img src="https://img.shields.io/badge/Google_Places-1F2428?style=flat-square&logo=googlemaps&logoColor=white" alt="Google Places" />
+      </td>
+    </tr>
+  </tbody>
+</table>
 ---
 
 <!-- Achievements Headline -->
@@ -195,44 +298,6 @@ Generates itineraries with real-time places, weather, transport and cost data.
   </tr>
 </table>
 
-
-
-<!-- Certifications Headline -->
-<img src="https://readme-typing-svg.demolab.com?font=Times+New+Roman&weight=700&size=24&duration=1&pause=100000&color=2DD4BF&vCenter=true&width=400&height=40&lines=%F0%9F%93%9C+Certifications" alt="Certifications" />
-
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <p><b>Cloud & AI</b></p>
-      <ul>
-        <li><b>Oracle:</b> OCI AI Foundations Associate</li>
-        <li><b>Microsoft:</b> AI & ML Concepts, AI in Azure, AI Agent, Power BI</li>
-        <li><b>AWS:</b> Cloud Essentials</li>
-      </ul>
-    </td>
-    <td width="50%" valign="top">
-      <p><b>Development & Systems</b></p>
-      <ul>
-        <li><b>Infosys Springboard:</b> AI/ML, Python, Java, Software Engineering & Agile</li>
-        <li><b>Cisco Networking Academy:</b> Linux Essentials</li>
-        <li><b>IIT Bombay Spoken Tutorial:</b> Java, CSS</li>
-      </ul>
-    </td>
-  </tr>
-</table>
-<!-- Let's Connect Headline -->
-<img src="https://readme-typing-svg.demolab.com?font=Times+New+Roman&weight=700&size=24&duration=1&pause=100000&color=2DD4BF&vCenter=true&width=400&height=40&lines=%F0%9F%A4%9D+Let's+Connect" alt="Let's Connect" />
-
-I'm always up for talking about agentic AI, RAG, LLMOps, or building something together.
-
-<div align="center">
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/rishi-patel09)
-[![Gmail](https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:rishipatel092005@gmail.com)
-
-</div>
-<!-- Contribution Snake Headline -->
-<!-- Contribution Snake Headline -->
 <img src="https://readme-typing-svg.demolab.com?font=Times+New+Roman&weight=700&size=24&duration=1&pause=100000&color=2DD4BF&vCenter=true&width=400&height=40&lines=Contribution+Snake" alt="Contribution Snake" />
 
 <div align="center">
