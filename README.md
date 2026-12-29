@@ -302,7 +302,7 @@
   </tr>
 </table>
 
-<img src="https://readme-typing-svg.demolab.com?font=Times+New+Roman&weight=700&size=24&duration=1&pause=100000&color=2DD4BF&vCenter=true&width=400&height=40&lines=Contribution+Snake" alt=" " />
+<img src="https://readme-typing-svg.demolab.com?font=Times+New+Roman&weight=700&size=24&duration=1&pause=100000&color=2DD4BF&vCenter=true&width=400&height=40&lines= " alt=" " />
 
 <div align="center">
   <img
