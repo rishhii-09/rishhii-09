@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="./1.gif" width="100%" alt="Developer Setup Banner" />
+</p>
+
 <div align="center">
 
   <!-- Animated Name: types "Hii ' Rishi Here" and stays permanent -->
