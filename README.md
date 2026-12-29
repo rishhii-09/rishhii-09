@@ -181,7 +181,9 @@
     </tr>
   </tbody>
 </table>
+
 ---
+
 <!-- Featured Projects Headline (Bold Playfair Display) -->
 <div align="left">
   <img
@@ -268,10 +270,11 @@
     </tr>
   </tbody>
 </table>
+
 ---
 
 <!-- Achievements Headline -->
-<img src="https://readme-typing-svg.demolab.com?font=Times+New+Roman&weight=700&size=24&duration=1&pause=100000&color=2DD4BF&vCenter=true&width=500&height=40&lines=%F0%9F%8F%86+Achievements+%26+Publications" alt="Achievements & Publications" />
+<img src="https://readme-typing-svg.demolab.com?font=Times+New+Roman&weight=700&size=24&duration=1&pause=100000&color=FFFFFF&vCenter=true&width=500&height=40&lines=%F0%9F%8F%86+Achievements+%26+Publications" alt="Achievements & Publications" />
 
 <table>
   <tr>
