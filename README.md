@@ -148,10 +148,7 @@
         <img src="https://img.shields.io/badge/Vercel-1F2428?style=for-the-badge&logo=vercel&logoColor=white" alt="Vercel" />
         <img src="https://img.shields.io/badge/n8n-1F2428?style=for-the-badge&logo=n8n&logoColor=white" alt="n8n" />
       </p>
-    </td>
-    <td width="38%" align="center" valign="middle">
-      <img src="./coding.gif" width="100%" alt="Tech Stack Animation" />
-    </td>
+   
   </tr>
 </table>
 
