@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./2.gif" width="100%" alt="Developer Setup Banner" />
+  <img src="./2.gif" width="100%" height="440" alt="Developer Setup Banner" />
 </p>
 
 <div align="center">
